@@ -8,7 +8,7 @@ I focus on backend development, networking, and security.
 - **Backend:** AI-assisted backend development
 - **Networking:** CCNA & CCNP coursework
 - **Security:** Penetration testing
-- **Tools:** Git, GitHubوVS Code, Postman, MySQL , Cisco Packet Tracer, Wireshark , Kali Linux, Nmap
+- **Tools:** Git, GitHub, VS Code, Postman, MySQL, Cisco Packet Tracer, Wireshark, Kali Linux, Nmap
 
 ## 🎯 Currently
 - Building backend projects with a focus on security
