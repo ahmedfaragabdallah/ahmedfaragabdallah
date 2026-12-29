@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ahmed Farag Abdallah 👋
 
-<!--
-**ahmedfaragabdallah/ahmedfaragabdallah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student based in Cairo, Egypt.
+I focus on backend development, networking, and security.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** C++, Python, Java
+- **Backend:** AI-assisted backend development
+- **Networking:** CCNA & CCNP coursework
+- **Security:** Penetration testing
+- **Tools:** Git, GitHubوVS Code, Postman, MySQL , Cisco Packet Tracer, Wireshark , Kali Linux, Nmap
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Currently
+- Building backend projects with a focus on security
+- Learning web development
+- Preparing for freelance work
+
+## 📫 Contact
+- Email: ahmedfaragabdallah111@outlook.com
+- X: [@A7medFareg](https://x.com/A7medFareg)
